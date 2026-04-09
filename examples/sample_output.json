@@ -1,0 +1,14 @@
+{
+  "profile": "adhd_style",
+  "scenario_name": "fundraising_timing",
+  "likely_actions": [
+    "make a fast directional decision with limited deliberation",
+    "accept higher-variance experiment to gain learning speed",
+    "prioritize immediate revenue or burn reduction"
+  ],
+  "rationale": [
+    "high combined decision-speed and time-pressure signal",
+    "higher risk tolerance under uncertainty conditions",
+    "short runway constraint dominates strategic optionality"
+  ]
+}

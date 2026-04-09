@@ -1,0 +1,9 @@
+{
+  "profile": "adhd_style",
+  "scenario": {
+    "scenario_name": "fundraising_timing",
+    "uncertainty": 7,
+    "time_pressure": 8,
+    "cash_runway_weeks": 9
+  }
+}
